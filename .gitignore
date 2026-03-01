@@ -119,3 +119,8 @@ nohup.out
 
 # Qiskit junkies
 *qiskit*
+
+# AgencyForge — Node.js / Next.js
+node_modules/
+.next/
+out/
